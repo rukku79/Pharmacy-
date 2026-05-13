@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pharmacy Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Main App (shown first) -->
+  <div id="appSection" class="app-section">
+    <header>
+      <h1>💊 Pharmacy Management System</h1>
+      <p>Welcome, <span id="currentUserLabel">Admin</span></p>
+    </header>
+
+    <main>
+      <!-- Dashboard -->
+      <section class="dashboard-section" id="dashboardSection" data-admin-only="true">
+        <h2>Admin Dashboard</h2>
+        <div class="dashboard-cards">
+          <div class="card">
+            <h3>Total Medicines</h3>
+            <p id="totalMedicines">0</p>
+          </div>
+          <div class="card">
+            <h3>Total Stock Quantity</h3>
+            <p id="totalStock">0</p>
+          </div>
+          <div class="card">
+            <h3>Total Stock Value (₹)</h3>
+            <p id="totalValue">0</p>
+          </div>
+          <div class="card">
+            <h3>Low Stock (&lt; 10)</h3>
+            <p id="lowStockCount">0</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Medicine Management -->
+      <section class="form-section" data-admin-only="true">
+      <h2>Add Medicine</h2>
+
+      <form id="medicineForm">
+        <input type="text" id="medName" placeholder="Medicine Name" required />
+        <input type="text" id="medCompany" placeholder="Company Name" required />
+        <input type="number" id="medPrice" placeholder="Price" required />
+        <input type="number" id="medStock" placeholder="Stock Quantity" required />
+
+        <button type="submit">Add Medicine</button>
+      </form>
+      </section>
+
+      <section class="table-section">
+      <h2>Medicine List</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Company</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody id="medicineTable">
+          <!-- Medicines will appear here -->
+        </tbody>
+      </table>
+    </section>
+
+      <!-- User Management (Admin only) -->
+      <section class="form-section" id="userSection" data-admin-only="true">
+        <h2>User Management</h2>
+
+        <form id="userForm">
+          <input type="text" id="userName" placeholder="Full Name" required />
+          <input type="text" id="userUsername" placeholder="Username" required />
+          <input type="password" id="userPassword" placeholder="Password" required />
+          <select id="userRole" required>
+            <option value="" disabled selected>Select Role</option>
+            <option value="admin">Admin</option>
+            <option value="staff">Staff</option>
+          </select>
+          <button type="submit">Add User</button>
+        </form>
+
+        <div class="table-section inner-table">
+          <h3>Registered Users</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Username</th>
+                <th>Role</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="userTable">
+              <!-- Users will appear here -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background: #0077ff;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+  }
+  
+  .form-section, .table-section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+  }
+  
+  h2 {
+    margin-bottom: 15px;
+  }
+  
+  form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  form input {
+    flex: 1;
+    min-width: 200px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  button {
+    padding: 10px 15px;
+    border: none;
+    background: #0077ff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #005fd4;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  thead {
+    background: #0077ff;
+    color: white;
+  }
+  
+  th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+  }
+  
+  .delete-btn {
+    background: red;
+    padding: 7px 10px;
+    border-radius: 5px;
+  }
+  
+  .delete-btn:hover {
+    background: darkred;
+  }
+  
+  /* Login */
+  .login-section {
+    max-width: 400px;
+    margin: 60px auto;
+    background: white;
+    padding: 25px 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.12);
+    text-align: center;
+  }
+  
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+  }
+  
+  .login-form input {
+    width: 100%;
+  }
+  
+  .error-text {
+    color: red;
+    margin-top: 10px;
+    min-height: 18px;
+  }
+  
+  .app-section header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .app-section header h1 {
+    margin: 0;
+  }
+  
+  .dashboard-section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 10px;
+  }
+  
+  .dashboard-cards .card {
+    background: #f4f6f9;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+  }
+  
+  .dashboard-cards .card h3 {
+    margin: 0 0 8px;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .dashboard-cards .card p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  #logoutBtn {
+    background: #ff4b4b;
+  }
+  
+  #logoutBtn:hover {
+    background: #d93636;
+  }
+  
+  #userSection .inner-table {
+    margin-top: 20px;
+  }
+  
